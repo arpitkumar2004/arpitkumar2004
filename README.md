@@ -57,8 +57,8 @@ I build production ML systems and do speech/NLP research — the kind that ships
 
 ## Experience
 
-### DocuReason RAG: A Grounded Framework for Multimodal Document Retrieval and Reasoning
-**Sponsered Research & Industrial Consultancy (SRIC), IIT Kharagpur** &nbsp;·&nbsp; May – Jul 2026  
+### DocuReason RAG: A Grounded Framework for Multimodal Document Retrieval and Reasoning &nbsp;·&nbsp; [PyPI](https://pypi.org/project/docureason-framework/)
+**Sponsered Research & Industrial Consultancy (SRIC), IIT Kharagpur** &nbsp;·&nbsp; May – Jul 2026 
 * Architected DocuReason, an enterprise-grade tri-path multimodal RAG framework for grounded document retrieval and reasoning across text, complex financial/scientific tables, and visual PDF documents under the guidance of Prof. Shyamal Kumar Das Mandal.
 * Integrated ColPali (colpali-engine) with Hugging Face Transformers (transformers, peft, accelerate) for vision-language document embedding, fused with BM25s hybrid lexical search, Qdrant vector database, and DuckDB tabular execution via Docling & EasyOCR parser pipelines—slashing retrieval hallucination rate by 45%.
 * Published and deployed the core framework to PyPI as docureason-framework with async FastAPI inference microservices, Pydantic schemas, and structured benchmarks—authored comprehensive research report
