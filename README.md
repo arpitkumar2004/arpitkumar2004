@@ -81,6 +81,7 @@ Benchmarked 7 deep learning architectures on the NISP dataset — from CNN and R
 
 | Project | Result | Stack |
 |:---|:---|:---|
+| [**DocuReason RAG Framework**](https://github.com/arpitkumar2004/DocuReason) | DocuReason RAG: A Grounded Framework for Multimodal Document Retrieval and Reasoning | ColPali, PyTorch, Transformers, FastAPI, Qdrant, DuckDB, BM25s, Docling, PyPI |
 | [**Multimodal Price Prediction**](https://github.com/arpitkumar2004/A_ML_2025) | `Top 0.5%` Amazon ML 2025 · SMAPE 25.45 · 469ms p95 latency · SHA-256 model fingerprinting · 46+ MLflow runs | PyTorch · SBERT · CLIP · XGBoost · LightGBM · CatBoost · Ridge · FastAPI · MLflow · DVC · DagsHub |
 | **RAG Employee Support Platform** *(repo uploading)* | `1st Place` GC OpenSoft '25 (Deloitte) · −35% resolution time · −40% hallucination rate · −30% cost/session · +50% API throughput | LangChain · OpenAI · FAISS · Chroma · FastAPI · Docker · Prometheus · Grafana · OpenTelemetry |
 | [**Text Summarization System**](https://github.com/arpitkumar2004/Text-Summarizer-Project) | Fine-tuned BART pipeline · end-to-end CI/CD deployment | PyTorch · HuggingFace · FastAPI · Docker · GitHub Actions |
