@@ -61,9 +61,9 @@ I build production ML systems and do speech/NLP research — the kind that ships
 **Sponsered Research & Industrial Consultancy (SRIC), IIT Kharagpur** &nbsp;·&nbsp; May – Jul 2026 
 * Architected DocuReason, an enterprise-grade tri-path multimodal RAG framework for grounded document retrieval and reasoning across text, complex financial/scientific tables, and visual PDF documents under the guidance of Prof. Shyamal Kumar Das Mandal.
 * Integrated ColPali (colpali-engine) with Hugging Face Transformers (transformers, peft, accelerate) for vision-language document embedding, fused with BM25s hybrid lexical search, Qdrant vector database, and DuckDB tabular execution via Docling & EasyOCR parser pipelines—slashing retrieval hallucination rate by 45%.
-* Published and deployed the core framework to PyPI as docureason-framework with async FastAPI inference microservices, Pydantic schemas, and structured benchmarks—authored comprehensive research report
-ColPali
+* Published and deployed the core framework to PyPI as docureason-framework with async FastAPI inference microservices, Pydantic schemas, and structured benchmarks—authored comprehensive research report.
 
+![ColPali](https://img.shields.io/badge/ColPali-30B259?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Transformers-3b82f6?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-30B259?style=flat-square&logo=FastAPI&logoColor=white)
