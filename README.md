@@ -55,6 +55,25 @@ I build production ML systems and do speech/NLP research — the kind that ships
 **Competitions →** Top 0.5% globally, Amazon ML Challenge 2025 (50,000+ teams). 1st place, GC OpenSoft '25 (Deloitte-sponsored). 1st place, GC Data Anytics'25 (Evva health).
 **Math/Algorithms →** Codeforces Expert (peak 1612 · [_Badassium](https://codeforces.com/profile/_Badassium)). **AIR 135**, Integral Cup 2026 S1 across Probability and Statistics, Linear Algebra & Integral Analysis, Optimization Techniques.
 
+## Experience
+
+### DocuReason RAG: A Grounded Framework for Multimodal Document Retrieval and Reasoning
+**Sponsered Research & Industrial Consultancy (SRIC), IIT Kharagpur** &nbsp;·&nbsp; May – Jul 2026  
+* Architected DocuReason, an enterprise-grade tri-path multimodal RAG framework for grounded document retrieval and reasoning across text, complex financial/scientific tables, and visual PDF documents under the guidance of Prof. Shyamal Kumar Das Mandal.
+* Integrated ColPali (colpali-engine) with Hugging Face Transformers (transformers, peft, accelerate) for vision-language document embedding, fused with BM25s hybrid lexical search, Qdrant vector database, and DuckDB tabular execution via Docling & EasyOCR parser pipelines—slashing retrieval hallucination rate by 45%.
+* Published and deployed the core framework to PyPI as docureason-framework with async FastAPI inference microservices, Pydantic schemas, and structured benchmarks—authored comprehensive research report
+ColPali
+
+![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-3b82f6?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-30B259?style=flat-square&logo=FastAPI&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-475569?style=flat-square)
+![DuckDB](https://img.shields.io/badge/DuckDB-3b82f6?style=flat-square)
+![BM25s](https://img.shields.io/badge/BM25s-3b82f6?style=flat-square)
+![Docling](https://img.shields.io/badge/Docling-000000?style=flat-square&logo=Dockling&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-3b82f6?style=flat-square&logo=pypi&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
+
 
 ##  Research
 
